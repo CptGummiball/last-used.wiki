@@ -6,4 +6,4 @@
 **Reference**
 * [Supported Versions](Supported-Versions)
 * [FAQ](FAQ)
-* [License and Permissions](License-and-Permissions)
+* [License](License)

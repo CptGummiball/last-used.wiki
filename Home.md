@@ -13,4 +13,4 @@ Runs on **Fabric** and **NeoForge** for Minecraft 26.3.
 
 * [Supported Versions](Supported-Versions): which file for which loader, tested versions
 * [FAQ](FAQ)
-* [License and Permissions](License-and-Permissions): what you may do, modpacks, permission requests
+* [License](License): MIT, modpacks welcome
